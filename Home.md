@@ -1,17 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Sigmar+One&display=swap')
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>HPD</title>
-  <meta name="description" content="The HTML5 Herald">
-  <meta name="author" content="SitePoint">
-  <link rel="stylesheet" href="style.css">
-</head>
-	<body>
-		
-<br>
-	<section id="pageheading"><strong>legal Authority</strong></h1></section>
+<strong>legal Authority</strong></h1></section>
 	    <hr>
 		    <section id="p">
                 <section id="blockquote"><strong> DIVISION 4. GENERAL PROVISIONS. PART 4. MAXIMS OF JURISPRUDENCE [3509 - 3548],3513:</strong> Any one may waive the advantage of a law intended solely for his benefit. But a law established for a public reason cannot be contravened by a private agreement.</section></p>
